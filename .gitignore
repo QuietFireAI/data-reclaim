@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated output — never commit personal data
+*.docx
+!examples/expected_*.docx
+docx_manifest.txt
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal data — safety net so a Takeout tree is never committed
+Takeout/
+Google-Takeout-Master/
+
+# Query-path outputs — never commit personal data
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+reclaim.db

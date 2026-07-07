@@ -1,0 +1,5 @@
+# Optional: only needed for semantic (concept) search via reclaim_semantic.py
+# and `reclaim_answer.py ask --mode semantic`.
+# Heavy-ish; downloads a ~130 MB model on first use. Not required for the core pipeline.
+fastembed>=0.3.0
+numpy>=1.24
